@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词工程"
+  short_description: "基于现有证据审核想法，生成可交接的提示词，按接手结果迭代"
+  default_prompt: "用 $prompt-engineering 审核我的想法，并整理成可交给其他 AI 的提示词。"
